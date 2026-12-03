@@ -12,16 +12,16 @@
 
 Estudante de **Engenharia de Software na UnB** (FCTE). Gosto de construir produtos completos, do backend ao front, e de usar IA para resolver problemas concretos.
 
-- 🎬 Hoje trabalho no **[Kairos](https://github.com/Joao151104/kairos)**, que transforma a gravação de um culto em cortes prontos para Reels e Shorts.
-- 🧠 Tenho interesse em visão computacional, processamento de áudio e LLMs.
-- 🛠️ Gosto de projetos com deploy, testes e CI desde o começo.
+- Hoje trabalho no **[Kairos](https://github.com/Joao151104/kairos)**, que transforma a gravação de um culto em cortes prontos para Reels e Shorts.
+- Tenho interesse em visão computacional, processamento de áudio e LLMs.
+- Gosto de projetos com deploy, testes e CI desde o começo.
 
 ## Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Joao151104/kairos">🎬 Kairos</a></h3>
+      <h3><a href="https://github.com/Joao151104/kairos">Kairos</a></h3>
       Recebe o vídeo do culto, transcreve a pregação, encontra os 5 melhores trechos e exporta cada um em 9:16 com legenda palavra a palavra.
       <br><br>
       <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
@@ -31,9 +31,9 @@ Estudante de **Engenharia de Software na UnB** (FCTE). Gosto de construir produt
       <img src="https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white">
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Joao151104/casa_de_leil-o">🔨 Arremate</a></h3>
+      <h3><a href="https://github.com/Joao151104/casa_de_leil-o">Arremate</a></h3>
       Casa de leilões de obras de arte com lances em tempo real, obras do acervo do Met Museum e comprovantes assinados que qualquer pessoa pode auditar no navegador.
-      <a href="https://arremate-a5vs.onrender.com">Ver online →</a>
+      <a href="https://arremate-a5vs.onrender.com">Ver online</a>
       <br><br>
       <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
       <img src="https://img.shields.io/badge/-Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white">
@@ -43,7 +43,7 @@ Estudante de **Engenharia de Software na UnB** (FCTE). Gosto de construir produt
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Joao151104/desafio_elite_dev">🎟️ Plataforma de Ingressos</a></h3>
+      <h3><a href="https://github.com/Joao151104/desafio_elite_dev">Plataforma de Ingressos</a></h3>
       Venda e validação de ingressos com papéis de organizador, cliente e portaria. Autenticação com Keycloak, cache com Redis e deploy na AWS.
       <br><br>
       <img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
@@ -52,7 +52,7 @@ Estudante de **Engenharia de Software na UnB** (FCTE). Gosto de construir produt
       <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Joao151104/cerrado-bird-classifier">🐦 Cerrado Bird Classifier</a></h3>
+      <h3><a href="https://github.com/Joao151104/cerrado-bird-classifier">Cerrado Bird Classifier</a></h3>
       Classificação de espécies de aves do Cerrado com deep learning.
       <br><br>
       <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
