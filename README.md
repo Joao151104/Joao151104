@@ -31,6 +31,16 @@ Estudante de **Engenharia de Software na UnB** (FCTE). Gosto de construir produt
       <img src="https://img.shields.io/badge/-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white">
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Joao151104/cerrado-bird-classifier">Cerrado Bird Classifier</a></h3>
+      Identifica 14 espécies de araras, papagaios e periquitos do Cerrado por foto. Transfer learning com ResNet-18 chegou a 84% de acerto no teste, contra 66% de uma CNN treinada do zero.
+      <br><br>
+      <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
+      <img src="https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Joao151104/casa_de_leil-o">Arremate</a></h3>
       Casa de leilões de obras de arte com lances em tempo real, obras do acervo do Met Museum e comprovantes assinados que qualquer pessoa pode auditar no navegador.
       <a href="https://arremate-a5vs.onrender.com">Ver online</a>
@@ -40,8 +50,6 @@ Estudante de **Engenharia de Software na UnB** (FCTE). Gosto de construir produt
       <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
       <img src="https://img.shields.io/badge/-React-20232a?style=flat-square&logo=react&logoColor=61DAFB">
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Joao151104/desafio_elite_dev">Plataforma de Ingressos</a></h3>
       Venda e validação de ingressos com papéis de organizador, cliente e portaria. Autenticação com Keycloak, cache com Redis e deploy na AWS.
@@ -51,20 +59,13 @@ Estudante de **Engenharia de Software na UnB** (FCTE). Gosto de construir produt
       <img src="https://img.shields.io/badge/-Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white">
       <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Joao151104/cerrado-bird-classifier">Cerrado Bird Classifier</a></h3>
-      Classificação de espécies de aves do Cerrado com deep learning.
-      <br><br>
-      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
-      <img src="https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
-    </td>
   </tr>
 </table>
 
 ## Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,react,vite,tailwind,nodejs,express,java&perline=10" alt="Linguagens e frameworks">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,ts,js,react,vite,tailwind,nodejs,express,java&perline=10" alt="Linguagens e frameworks">
   <br>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prisma,docker,aws,nginx,githubactions,git,linux&perline=10" alt="Dados e infraestrutura">
 </p>
